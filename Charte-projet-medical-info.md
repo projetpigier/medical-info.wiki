@@ -1,5 +1,5 @@
 ### LIBELLE DU THEME:
-Application mobile permettant de suivre votre dossier médical indépendamment des prestataires de soins médicaux
+Application web permettant de suivre votre dossier médical indépendamment des prestataires de soins médicaux
 ### PROBLEMATIQUE :
 * Pas de suivi de dossier médical d’un patient d’un centre de santé à un autre
 * Pas d’accès à votre historique médical en cas d’urgence sanitaire
